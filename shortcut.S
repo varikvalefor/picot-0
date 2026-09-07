@@ -613,3 +613,8 @@
 #define	DMA_MPU_LARx_OFFSET(x)	0x508 + 0x08 * x
 #define	DMA_CHx_DBG_CTDREQ_OFFSET(x)	0x800 + 0x40 * x
 #define	DMA_CHx_DBG_TCR_OFFSET(x)	0x804 + 0x40 * x
+
+# 12.13.5 DS
+#define	SHA256_CSR_OFFSET	0x00
+#define	SHA256_WDATA_OFFSET	0x04
+#define	SHA256_SUMx_OFFSET(x)	0x08 + 4 * x
