@@ -145,6 +145,11 @@
 #define	TMDS_PEEK_DOUBLE_Lx_OFFSET	0x1D0 + 8 * x
 #define	TMDS_POP_DOUBLE_Lx_OFFSET	0x1D4 + 8 * x
 
+# 4.3.1 DS
+#define	WRITE_ONCEx(x)	0x800 + 4 * x
+#define	BOOTLOCK_STAT	0x808
+#define	BOOTLOCKx(x)	0x80C + 4 * x
+
 # 4.4.5 DS
 #define	XIP_CTRL_CTRL_OFFSET	0x00
 #define	XIP_CTRL_STAT_OFFSET	0x04
