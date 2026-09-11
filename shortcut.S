@@ -126,7 +126,6 @@
 #define	INTERPx_PEEK_FULL_OFFSET(x)	0x0A8 + 0x40 * x
 #define	INTERPx_ACCUMy_ADD_OFFSET(x,y)	0x0B4 + 0x40 * x + 4 * y
 #define	INTERPx_BASE_1AND0_OFFSET(x)	0x0BC + 0x40 * x
-# ni'o la .varik. cu pilno la'oi .Haskell. tu'a le me'oi .SPINLOCK. pagbu
 #define	SPINLOCK_x_OFFSET(x)	0x100 + x * 4
 #define	DOORBELL_OUT_SET_OFFSET	0x180
 #define	DOORBELL_OUT_CLR	0x184
