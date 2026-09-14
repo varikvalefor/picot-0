@@ -1,4 +1,4 @@
-# ni'o la .varik. cu zbasu ki'u zo'e joi le su'u vo'a vilco lo ka ce'u co'e ja jmibi'o la'oi .RP2350.  .i filri'a le nu la .varik. cu facki kei ga joi le nu la .varik. cu se melbi la'oi .Kaleidoscopico. gi ga joi le nu la .varik. cu se melbi la'o glibau. Sum Ergo Demonstro .glibau... gi le su'u la .varik. cu te vecnu le mu'oi glibau. Raspberry Pi Pico 2 W .glibau... ce'o cu co'e ja se dibmle ri
+# ni'o la .varik. cu zbasu ki'u zo'e joi le su'u vo'a vilco lo ka ce'u co'e ja jmibi'o la'oi .RP2350.  .i filri'a le nu la .varik. cu facki kei fa ga joi le nu la .varik. cu se melbi la'oi .Kaleidoscopico. gi ga joi le nu la .varik. cu se melbi la'o glibau. Sum Ergo Demonstro .glibau... gi le su'u la .varik. cu te vecnu le mu'oi glibau. Raspberry Pi Pico 2 W .glibau... ce'o cu co'e ja se dibmle ri
 # .i jitfa fa le du'u frili la .varik.  .i ku'i la .varik. cu cinmo le ka co'e ja cadga fa lo nu ce'u jikca pe'a la'oi .RP2350.
 # .i ji'a la .varik. cu jinvi le du'u lo so'i jai filri'a be tu'a la'oi .RP2350. cu jai tolmapti tu'a la'oi .Unlicense. noi vo'a pilno ke'a
 
