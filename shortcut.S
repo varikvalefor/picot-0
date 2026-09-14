@@ -572,7 +572,7 @@
 #define	PWM_DIV_INT_OFFSET	4
 #define	PWM_DIV_FRAC_OFFSET	0
 #define	PWM_CHx_CTR_OFFSET(x)	8 + x * 0x14
-#define	PWM_CHx_CC_OFFSET(x)	C + x * 0x14
+#define	PWM_CHx_CC_OFFSET(x)	0xC + x * 0x14
 #define	PWM_CC_B_OFFSET	16
 #define	PWM_CC_A_OFFSET	0
 #define	PWM_CHx_TOP_OFFSET(x)	0x10 + x * 0x14
