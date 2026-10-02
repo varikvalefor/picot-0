@@ -428,6 +428,7 @@
 
 #define	TICKS_X_CTRL_RUNNING_BIT	1
 #define	TICKS_X_CTRL_ENABLE_BIT	0
+
 # 9.11 DS
 #define	IO_BANK0_GPIOx_STATUS(x)	0x000 + 0x008 * x
 #define	IO_BANK0_GPIOx_CTRL(x)	0x004 + 0x008 * x
