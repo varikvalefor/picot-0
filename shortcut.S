@@ -145,6 +145,31 @@
 #define	TMDS_PEEK_DOUBLE_Lx_OFFSET	0x1D0 + 8 * x
 #define	TMDS_POP_DOUBLE_Lx_OFFSET	0x1D4 + 8 * x
 
+# 3.2 DS
+#define	TIMERx_IRQ_z(x,z)	z + (4 * x)
+#define	PWM_IRQ_WRAP_x(x)	8 + x
+#define	DMA_IRQ_x(x)	10 + x
+#define	USBCTRL_IRQ	14
+#define	PIOx_IRQ_z(x,z)	15 + z + (2 * x)
+#define	IO_IRQ_BANK0	21
+#define	SIO_IRQ_FIFO	25
+#define	SIO_IRQ_BELL	26
+#define	SIO_IRQ_FIFO_NS	27
+#define	SIO_IRQ_BELL_NS	28
+#define	CLOCKS_IRQ	30
+#define	SPIx_IRQ(x)	31 + x
+#define	UARTx_IRQ(x)	33 + x
+#define	ADC_IRQ_FIFO	35
+#define	I2Cx_IRQ(x)	36 + x
+#define	OTP_IRQ	38
+#define	TRNG_IRQ	38
+#define	PROCx_IRQ_CTI(x)	40 + x
+#define	PLL_SYS_IRQ	42
+#define	PLL_USB_IRQ	43
+#define	POWMAN_IRQ_POW	44
+#define	TIMERMAN_IRQ_POW	45
+#define	SPAREIRQ_IRQ_x(x)	46 + x
+
 # 4.3.1 DS
 #define	WRITE_ONCEx(x)	0x800 + 4 * x
 #define	BOOTLOCK_STAT	0x808
