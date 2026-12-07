@@ -170,6 +170,54 @@
 #define	TIMERMAN_IRQ_POW	45
 #define	SPAREIRQ_IRQ_x(x)	46 + x
 
+# 3.8.9 DS
+#define	MSTATUS	0x300
+#define	MISA	0x301
+#define	MEDELEG	0x302
+#define	MIDELEG	0x303
+#define	MIE	0x304
+#define	MTVEC	0x305
+#define	MCOUNTEREN	0x306
+#define	MENVCFG	0x30A
+#define	MSTATUSH	0x310
+#define	MENVCFGH	0x31A
+#define	MCOUNTINHIBIT	0x320
+#define	MHPMEVENTx(x)	0x320 + x	// .i li ci cu pa moi
+#define	MSCRATCH	0x340
+#define	MEPC	0x341
+#define	MCAUSE	0x342
+#define	MTVAL	0x343
+#define	MIP	0x344
+#define	PMPCFGx(x)	0x3A0 + x
+#define	PMPADDRx(x)	0x3B0 + x
+#define	TSELECT	0x7A0
+#define	TDATAx(x)	0x7A1 + x
+#define	DCSR	0x7B0
+#define	DPC	0x7B1
+#define	MCYCLE	0xB00
+#define	MINSTRET	0xB02
+#define	MHPMCOUNTERx(x)		0xB00 + x	// .i li ci cu pa moi
+#define	MCYCLEH	0xB80
+#define	MINSRETH	0xB82
+#define	MHPMCOUNTERxH(x)	0xB800 + x	// .i li ci cu pa moi
+#define	MHPMCOUNTERxH(x)	0xB800 + x	// .i li ci cu pa moi
+#define	PMPCFGM0	0xBD0
+#define	MEIEA	0xBE0
+#define	MEIPA	0xBE1
+#define	MEIFA	0xBE2
+#define	MEIPRA	0xBE3
+#define	MEINEXT	0xBE4
+#define	MEICONTEXT	0xBE5
+#define	MSLEEP	0xBF0
+#define	DMDATA0	0xBFF
+#define	CYCLE	0xC00
+#define	INSTRETH	0xC82
+#define	MVENDORID	0xF11
+#define	MARCHID	0xF12
+#define	MMPID	0xF13
+#define	MHARTID	0xF14
+#define	MCONFIGPTR	0xF15
+
 # 4.3.1 DS
 #define	WRITE_ONCEx(x)	0x800 + 4 * x
 #define	BOOTLOCK_STAT	0x808
