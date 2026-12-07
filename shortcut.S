@@ -218,6 +218,8 @@
 #define	MEPC	0x341
 #define	MEPC_PC_BIT	2
 #define	MCAUSE	0x342
+#define	MCAUSE_INTERRUPT_BIT	31
+#define	MCAUSE_CODE_BIT	0
 #define	MTVAL	0x343
 #define	MIP	0x344
 #define	PMPCFGx(x)	0x3A0 + x
