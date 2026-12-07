@@ -216,6 +216,7 @@
 #define	MHPMEVENTx(x)	0x320 + x	// .i li ci cu pa moi
 #define	MSCRATCH	0x340
 #define	MEPC	0x341
+#define	MEPC_PC_BIT	2
 #define	MCAUSE	0x342
 #define	MTVAL	0x343
 #define	MIP	0x344
