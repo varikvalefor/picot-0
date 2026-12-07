@@ -226,6 +226,26 @@
 #define	MIP_MTP_BIT	7
 #define	MIP_MSIP_BIT	3
 #define	PMPCFGx(x)	0x3A0 + x
+#define	PMPCFG_R3_L_BIT	31
+#define	PMPCFG_R3_A_BIT	27
+#define	PMPCFG_R3_R_BIT	26
+#define	PMPCFG_R3_W_BIT	25
+#define	PMPCFG_R3_X_BIT	24
+#define	PMPCFG_R2_L_BIT	23
+#define	PMPCFG_R2_A_BIT	19
+#define	PMPCFG_R2_R_BIT	18
+#define	PMPCFG_R2_W_BIT	17
+#define	PMPCFG_R2_X_BIT	16
+#define	PMPCFG_R1_L_BIT	15
+#define	PMPCFG_R1_A_BIT	11
+#define	PMPCFG_R1_R_BIT	10
+#define	PMPCFG_R1_W_BIT	9
+#define	PMPCFG_R1_X_BIT	8
+#define	PMPCFG_R0_L_BIT	7
+#define	PMPCFG_R0_A_BIT	3
+#define	PMPCFG_R0_R_BIT	2
+#define	PMPCFG_R0_W_BIT	1
+#define	PMPCFG_R0_X_BIT	0
 #define	PMPADDRx(x)	0x3B0 + x
 #define	TSELECT	0x7A0
 #define	TDATAx(x)	0x7A1 + x
