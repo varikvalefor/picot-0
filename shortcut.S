@@ -211,6 +211,8 @@
 #define	MSTATUSH	0x310
 #define	MENVCFGH	0x31A
 #define	MCOUNTINHIBIT	0x320
+#define	MCOUNTINHIBIT_IR_BIT	2
+#define	MCOUNTINHIBIT_CY_BIT	0
 #define	MHPMEVENTx(x)	0x320 + x	// .i li ci cu pa moi
 #define	MSCRATCH	0x340
 #define	MEPC	0x341
