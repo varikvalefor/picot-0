@@ -222,6 +222,9 @@
 #define	MCAUSE_CODE_BIT	0
 #define	MTVAL	0x343
 #define	MIP	0x344
+#define	MIP_MEIP_BIT	11
+#define	MIP_MTP_BIT	7
+#define	MIP_MSIP_BIT	3
 #define	PMPCFGx(x)	0x3A0 + x
 #define	PMPADDRx(x)	0x3B0 + x
 #define	TSELECT	0x7A0
