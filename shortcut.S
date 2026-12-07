@@ -172,6 +172,11 @@
 
 # 3.8.9 DS
 #define	MSTATUS	0x300
+#define	MSTATUS_TW_BIT	21
+#define	MSTATUS_MPRV_BIT	17
+#define	MSTATUS_MPP_BIT	11
+#define	MSTATUS_MPIE_BIT	7
+#define	MSTATUS_MIE_BIT	3
 #define	MISA	0x301
 #define	MEDELEG	0x302
 #define	MIDELEG	0x303
