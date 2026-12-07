@@ -200,6 +200,8 @@
 #define	MIE_MTIE_BIT	7
 #define	MIE_MEIE_BIT	11
 #define	MTVEC	0x305
+#define	MTVEC_BASE_BIT	2
+#define	MTVEC_MODE_BIT	0
 #define	MCOUNTEREN	0x306
 #define	MENVCFG	0x30A
 #define	MSTATUSH	0x310
