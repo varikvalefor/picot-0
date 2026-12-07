@@ -196,6 +196,9 @@
 #define	MEDELEG	0x302
 #define	MIDELEG	0x303
 #define	MIE	0x304
+#define	MIE_MSIE_BIT	3
+#define	MIE_MTIE_BIT	7
+#define	MIE_MEIE_BIT	11
 #define	MTVEC	0x305
 #define	MCOUNTEREN	0x306
 #define	MENVCFG	0x30A
