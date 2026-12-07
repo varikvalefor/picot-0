@@ -249,6 +249,21 @@
 #define	PMPADDRx(x)	0x3B0 + x
 #define	TSELECT	0x7A0
 #define	TDATAx(x)	0x7A1 + x
+#define	TDATA_TYPE_BIT	28
+#define	TDATA_DMODE_BIT	27
+#define	TDATA_MASKMAX_BIT	21
+#define	TDATA_HIT_BIT	20
+#define	TDATA_SELECT_BIT	19
+#define	TDATA_TIMING_BIT	18
+#define	TDATA_SIZELO_BIT	16
+#define	TDATA_ACTION_BIT	12
+#define	TDATA_CHAIN_BIT	11
+#define	TDATA_MATCH_BIT	7
+#define	TDATA_M_BIT	6
+#define	TDATA_U_BIT	3
+#define	TDATA_EXECUTE_BIT	2
+#define	TDATA_STORE_BIT	1
+#define	TDATA_LOAD_BIT	0
 #define	DCSR	0x7B0
 #define	DPC	0x7B1
 #define	MCYCLE	0xB00
