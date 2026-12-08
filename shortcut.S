@@ -285,6 +285,8 @@
 #define	MHPMCOUNTERxH(x)	0xB800 + x	// .i li ci cu pa moi
 #define	PMPCFGM0	0xBD0
 #define	MEIEA	0xBE0
+#define	MEIEA_WINDOW_BIT	16
+#define	MEIEA_INDEX_BIT	0
 #define	MEIPA	0xBE1
 #define	MEIFA	0xBE2
 #define	MEIPRA	0xBE3
