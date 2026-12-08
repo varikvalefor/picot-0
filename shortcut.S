@@ -275,6 +275,7 @@
 #define	DCSR_STEP_BIT	2
 #define	DCSR_PRV_BIT	0
 #define	DPC	0x7B1
+#define	DPC_PC_BIT	1
 #define	MCYCLE	0xB00
 #define	MINSTRET	0xB02
 #define	MHPMCOUNTERx(x)		0xB00 + x	// .i li ci cu pa moi
