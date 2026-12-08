@@ -318,6 +318,8 @@
 #define	CYCLE	0xC00
 #define	INSTRETH	0xC82
 #define	MVENDORID	0xF11
+#define	MVENDORID_BANK_BIT	7
+#define	MVENDORID_OFFSET_BIT	0
 #define	MARCHID	0xF12
 #define	MMPID	0xF13
 #define	MHARTID	0xF14
