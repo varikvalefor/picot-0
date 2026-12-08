@@ -288,6 +288,8 @@
 #define	MEIEA_WINDOW_BIT	16
 #define	MEIEA_INDEX_BIT	0
 #define	MEIPA	0xBE1
+#define	MEIPA_WINDOW_BIT	16
+#define	MEIPA_INDEX_BIT	0
 #define	MEIFA	0xBE2
 #define	MEIPRA	0xBE3
 #define	MEINEXT	0xBE4
