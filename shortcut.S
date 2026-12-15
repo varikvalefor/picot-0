@@ -1,11 +1,11 @@
-# ni'o la .varik. cu zbasu ki'u zo'e joi le su'u vo'a vilco lo ka ce'u co'e ja jmibi'o la'oi .RP2350.  .i filri'a le nu la .varik. cu facki kei fa ga joi le nu la .varik. cu se melbi la'oi .Kaleidoscopico. gi ga joi le nu la .varik. cu se melbi la'o glibau. Sum Ergo Demonstro .glibau... gi le su'u la .varik. cu te vecnu le mu'oi glibau. Raspberry Pi Pico 2 W .glibau... ce'o cu co'e ja se dibmle ri
-# .i jitfa fa le du'u frili la .varik.  .i ku'i la .varik. cu cinmo le ka co'e ja cadga fa lo nu ce'u jikca pe'a la'oi .RP2350.
-# .i ji'a la .varik. cu jinvi le du'u lo so'i jai filri'a be tu'a la'oi .RP2350. cu jai tolmapti tu'a la'oi .Unlicense. noi vo'a pilno ke'a
+// ni'o la .varik. cu zbasu ki'u zo'e joi le su'u vo'a vilco lo ka ce'u co'e ja jmibi'o la'oi .RP2350.  .i filri'a le nu la .varik. cu facki kei fa ga joi le nu la .varik. cu se melbi la'oi .Kaleidoscopico. gi ga joi le nu la .varik. cu se melbi la'o glibau. Sum Ergo Demonstro .glibau... gi le su'u la .varik. cu te vecnu le mu'oi glibau. Raspberry Pi Pico 2 W .glibau... ce'o cu co'e ja se dibmle ri
+// .i jitfa fa le du'u frili la .varik.  .i ku'i la .varik. cu cinmo le ka co'e ja cadga fa lo nu ce'u jikca pe'a la'oi .RP2350.
+// .i ji'a la .varik. cu jinvi le du'u lo so'i jai filri'a be tu'a la'oi .RP2350. cu jai tolmapti tu'a la'oi .Unlicense. noi vo'a pilno ke'a
 
-# .i la .varik. cu na'e skicu lo du'u mo kau kei ki'u zo'e joi le su'u vo'a jinvi le du'u banzuka fa ko'a goi le velski je ke se zbasu be lo prenu pe la'o glibau. Raspberry Pi .glibau.
-# .i ku'i la .varik. cu jinvi le du'u cumki fa lo nu filri'a fa lo nu vo'a ciksi lo su'o me'oi .assembly. co'e poi vo'a jinvi lo du'u ko'a na mutce le ka ce'u .indika tu'a ke'a  .i ku'i ji'a la .varik. cu jinvi le du'u cumki fa lo nu li'armi lo prenu je ke banzuka be le ka ce'u se slabu tu'a la'oi .RP2350.
+// .i la .varik. cu na'e skicu lo du'u mo kau kei ki'u zo'e joi le su'u vo'a jinvi le du'u banzuka fa ko'a goi le velski je ke se zbasu be lo prenu pe la'o glibau. Raspberry Pi .glibau.
+// .i ku'i la .varik. cu jinvi le du'u cumki fa lo nu filri'a fa lo nu vo'a ciksi lo su'o me'oi .assembly. co'e poi vo'a jinvi lo du'u ko'a na mutce le ka ce'u .indika tu'a ke'a  .i ku'i ji'a la .varik. cu jinvi le du'u cumki fa lo nu li'armi lo prenu je ke banzuka be le ka ce'u se slabu tu'a la'oi .RP2350.
 
-# .i ji'a la .varik. cu jinvi le du'u cumki fa lo nu vo'a zbasu cu jai filri'a lo nu vo'a tcidu ko'a  .i ku'i la .varik. na birti  .i ku'i la .varik. cu jinvi le du'u le datnyvei cu jai filri'a le nu vo'a facki le du'u la'oi .GPIO_OUT. frica la'oi .GPIO_OUT_XOR. ni'i ma kau... kei noi vo'a morji fi le nu ri se cfipu tu'a ke'a
+// .i ji'a la .varik. cu jinvi le du'u cumki fa lo nu vo'a zbasu cu jai filri'a lo nu vo'a tcidu ko'a  .i ku'i la .varik. na birti  .i ku'i la .varik. cu jinvi le du'u le datnyvei cu jai filri'a le nu vo'a facki le du'u la'oi .GPIO_OUT. frica la'oi .GPIO_OUT_XOR. ni'i ma kau... kei noi vo'a morji fi le nu ri se cfipu tu'a ke'a
 
 # 2.2 DS
 #define	ROM_BASE	0x00000000
