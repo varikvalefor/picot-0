@@ -628,7 +628,7 @@
 #define	IO_BANK0_IRQSUMMARY_COMA_WAKE_SECUREx(x)	(0x220 + 4 * x)
 #define	IO_BANK0_IRQSUMMARY_COMA_WAKE_NONSECUREx(x)	(0x228 + 4 * x)
 #define	IO_BANK0_INTRx(x)	0x230 + 4 * x
-#define	IO_BANK0_PROCx_INTEy(x,y)	0x248 + 0x48 * x + 4 * y
+#define	IO_BANK0_PROCx_INTEy(x,y)	(0x248 + 0x48 * x + 4 * y)
 #define	IO_BANK0_PROCx_INTFy(x,y)	0x260 + 0x48 * x + 4 * y
 #define	IO_BANK0_PROCx_INTSy(x,y)	0x278 + 0x48 * x + 4 * y
 #define	IO_BANK0_DORMANT_WAKE_INTEx(x)	0x2D8 + 4 * x
