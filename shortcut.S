@@ -622,7 +622,7 @@
 
 # 9.11 DS
 #define	IO_BANK0_GPIOx_STATUS(x)	(0x000 + 0x008 * x)
-#define	IO_BANK0_GPIOx_CTRL(x)	0x004 + 0x008 * x
+#define	IO_BANK0_GPIOx_CTRL(x)	(0x004 + 0x008 * x)
 #define	IO_BANK0_IRQSUMMARY_PROCx_SECUREy(x,y)	0x200 + 0x10 * x + 4 * y
 #define	IO_BANK0_IRQSUMMARY_PROCx_NONSECUREy(x,y)	0x208 + 0x10 * x + 4 * y
 #define	IO_BANK0_IRQSUMMARY_COMA_WAKE_SECUREx(x)	0x220 + 4 * x
