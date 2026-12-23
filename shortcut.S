@@ -632,7 +632,7 @@
 #define	IO_BANK0_PROCx_INTFy(x,y)	(0x260 + 0x48 * x + 4 * y)
 #define	IO_BANK0_PROCx_INTSy(x,y)	(0x278 + 0x48 * x + 4 * y)
 #define	IO_BANK0_DORMANT_WAKE_INTEx(x)	(0x2D8 + 4 * x)
-#define	IO_BANK0_DORMANT_WAKE_INTFx(x)	0x2F0 + 4 * x
+#define	IO_BANK0_DORMANT_WAKE_INTFx(x)	(0x2F0 + 4 * x)
 #define	IO_BANK0_DORMANT_WAKE_INTSx(x)	0x308 + 4 * x
 
 #define	IO_BANK0_GPIO_STATUS_IRQTOPROC_BIT	26
