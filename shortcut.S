@@ -777,6 +777,32 @@
 
 # 11.7 DS
 #define	PIOx_BASE(x)	(0x50200000 + (0x00100000 * x))
+#define	PIO_CTRL_OFFSET	000
+#define	PIO_FSTAT_OFFSET	004
+#define	PIO_FDEBUG_OFFSET	008
+#define	PIO_FLEVEL_OFFSET	00C
+#define	PIO_TXFx_OFFSET(x)	(0x010 + (0x004 * x))
+#define	PIO_RXFx_OFFSET(x)	(0x020 + (0x004 * x))
+#define	PIO_IRQ_OFFSET	030
+#define	PIO_IRQ_FORCE_OFFSET	034
+#define	PIO_INPUT_SYNC_BYPASS_OFFSET	038
+#define	PIO_DBG_PADOUT_OFFSET	03C
+#define	PIO_DBG_PADOE_OFFSET	040
+#define	PIO_DBG_CFGINFO_OFFSET	044
+#define	PIO_INSTR_MEMx_OFFSET(x)	(0x048 + (0x004 * x))
+#define	PIO_SMx_CLKDIV_OFFSET(x)	(0x0C8 + (0x018 * x))
+#define	PIO_SMx_EXECCTRL_OFFSET(x)	(0x0CC + (0x018 * x))
+#define	PIO_SMx_SHIFTCTRL_OFFSET(x)	(0x0D0 + (0x018 * x))
+#define	PIO_SMx_ADDR_OFFSET(x)	(0x0D4 + (0x018 * x))
+#define	PIO_SMx_INSTR_OFFSET(x)	(0x0D8 + (0x018 * x))
+#define	PIO_SMx_PINCTRL_OFFSET(x)	(0x0DC + (0x018 * x))
+#define	PIO_RXFx_PUTGETz_OFFSET(x,z)	(0x128 + (0x4 * z) + (0x10 * x))
+#define	PIO_GPIOBASE_OFFSET	168
+#define	PIO_INTR_OFFSET	16C
+#define	PIO_IRQx_INTE_OFFSET(x)	(0x170 + (0x00C * x))
+#define	PIO_IRQx_INTF_OFFSET(x)	(0x174 + (0x00C * x))
+#define	PIO_IRQx_INTS_OFFSET(x)	(0x178 + (0x00C * x))
+
 
 # 12.1 DS
 #define	UARTDR_OFFSET	0x000
