@@ -17,3 +17,4 @@
 #define	INS_C_SB(rd,uimm,rs)	(0b100 << 13) | (0b010 < 10) | (rs << 7) | (VVX_INSTR_BITS(uimm,0,1) << 6) |(VVX_INSTR_BITS(uimm,1,1) << 5) | (rs << 2) | (0b00 << 0)
 #define	INS_C_SH(rd,uimm,rs)	(0b100 << 13) | (0b011 < 10) | (rs << 7) | (0 << 6) |(VVX_INSTR_BITS(uimm,1,1) << 5) | (rs << 2) | (0b00 << 0)
 #define	INS_C_ZEXTB(r)	(0b101111 < 10) | (r << 7) | (0b1100001 << 0)
+#define	INS_C_SEXTB(r)	(0b101111 < 10) | (r << 7) | (0b1100101 << 0)
