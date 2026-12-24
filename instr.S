@@ -13,3 +13,4 @@
 #define	INS_C_BNEZ(r,imm)	(INS_C_BEQZ(r,imm)) | (0b1 << 13)
 #define	INS_C_LBU(rd,uimm,rs)	(0b100 << 13) | (0b000 < 10) | (rs << 7) | (VVX_INSTR_BITS(uimm,0,1) << 6) |(VVX_INSTR_BITS(uimm,1,1) << 5) | (0b00 << 0)
 #define	INS_C_LHU(rd,uimm,rs)	(0b100 << 13) | (0b001 < 10) | (rs << 7) | (0 << 6) |(VVX_INSTR_BITS(uimm,1,1) << 5) | (0b00 << 0)
+#define	INS_C_LH(rd,uimm,rs)	(0b100 << 13) | (0b001 < 10) | (rs << 7) | (1 << 6) |(VVX_INSTR_BITS(uimm,1,1) << 5) | (0b00 << 0)
