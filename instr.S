@@ -8,3 +8,4 @@
 #define	INS_C_SUB(r1, r2)	(0b100 << 13) | (0 << 12) | (0b11 << 10) | (r1 << 7) | (0b00 << 5) | (r2 << 2) | (0b01 << 0)
 #define	INS_C_XOR(r1, r2)	(INS_C_SUB(r1, r2)) | (0b01 << 5)
 #define	INS_C_OR(r1, r2)	(INS_C_SUB(r1, r2)) | (0b10 << 5)
+#define	INS_C_AND(r1, r2)	(INS_C_SUB(r1, r2)) | (0b11 << 5)
