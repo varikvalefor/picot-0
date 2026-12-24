@@ -7,3 +7,4 @@
 #define	INS_C_ANDI(rs, imm)	(0b100 << 13) | (VVX_INSTR_BITS(imm,5,1) << 12) | (0b10 << 10) | (rs << 7) | (VVX_INSTR_BITS(imm,0,4) << 2) | (0b01 << 0)
 #define	INS_C_SUB(r1, r2)	(0b100 << 13) | (0 << 12) | (0b11 << 10) | (r1 << 7) | (0b00 << 5) | (r2 << 2) | (0b01 << 0)
 #define	INS_C_XOR(r1, r2)	(INS_C_SUB(r1, r2)) | (0b01 << 5)
+#define	INS_C_OR(r1, r2)	(INS_C_SUB(r1, r2)) | (0b10 << 5)
