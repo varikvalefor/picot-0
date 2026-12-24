@@ -20,4 +20,3 @@
 #define	INS_C_SEXTB(r)	(INS_C_ZEXTB(r)) | (0b1 << 2)
 #define	INS_C_ZEXTH(r)	(INS_C_ZEXTB(r)) | (0b1 << 3)
 #define	INS_C_SEXTH(r)	(INS_C_ZEXTH(r)) | (0b1 << 2)
-#define	INS_C_ZEXTW(r)	(0b100111 < 10) | (r << 7) | (0b1110001 << 0)
