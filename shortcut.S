@@ -222,7 +222,7 @@
 #define	MTVAL	0x343
 #define	MIP	0x344
 #define	MIP_MEIP_BIT	11
-#define	MIP_MTP_BIT	7
+#define	MIP_MTIP_BIT	7
 #define	MIP_MSIP_BIT	3
 #define	PMPCFGx(x)	0x3A0 + x
 #define	PMPCFG_R3_L_BIT	31
