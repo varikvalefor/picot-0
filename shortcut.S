@@ -992,6 +992,23 @@
 #define	DMA_CHx_DBG_CTDREQ_OFFSET(x)	0x800 + 0x40 * x
 #define	DMA_CHx_DBG_TCR_OFFSET(x)	0x804 + 0x40 * x
 
+#define	DMA_DREQ_PIOx_TXz(x,z)	z + (8 * x)
+#define	DMA_DREQ_PIOx_RXz(x,z)	(4 + z) + (8 * x)
+#define	DMA_DREQ_SPIx_TX(x)	24 + (2 * x)
+#define	DMA_DREQ_SPIx_RX(x)	25 + (2 * x)
+#define	DMA_DREQ_UARTx_TX(x)	28 + (2 * x)
+#define	DMA_DREQ_UARTx_RX(x)	29 + (2 * x)
+#define	DMA_DREQ_PWM_WRAPx(x)	32 + x
+#define	DMA_DREQ_I2Cx_TX(x)	44 + (2 * x)
+#define	DMA_DREQ_I2Cx_RX(x)	45 + (2 * x)
+#define	DMA_DREQ_ADC	48
+#define	DMA_DREQ_XIP_STREAM	49
+#define	DMA_DREQ_XIP_QMITX	50
+#define	DMA_DREQ_XIP_QMIRX	51
+#define	DMA_DREQ_HSTX	52
+#define	DMA_DREQ_CORESIGHT	53
+#define	DMA_DREQ_SHA256	54
+
 # 12.13.5 DS
 #define	SHA256_CSR_OFFSET	0x00
 #define	SHA256_CSR_BSWAP_BIT	12
